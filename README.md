@@ -1,6 +1,6 @@
 # Pizza Sales Analysis & Interactive Dashboard (SQL Server & Excel)
 
-![Pizza Sales Dashboard](Image/dashboard.PNG)
+![Pizza Sales Dashboard](img/dashboard.PNG)
 
 Interactive end-to-end sales analytics solution built with **SQL Server (T-SQL)**, **Power Query**, **PivotTables**, and a **VBA reset macro** — turning **48,620 order lines** into actionable insights on peak demand windows, product performance, and revenue drivers.
 
