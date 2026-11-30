@@ -81,3 +81,57 @@ Interactive Dashboard
         ▼
 VBA Macro (ClearAllFilters.bas)
            One-click "Reset All Filters" across all slicers & timeline
+```
+---
+
+## 7. Repository Structure
+ 
+```text
+Pizza-Sales-Analysis-SQL-Excel/
+├── README.md
+├── Dataset/
+│   └── pizza_sales.csv                # Raw transactional dataset (48,620 rows)
+├── Excel-Dashboard/
+│   └── pizza_sales.xlsm               # Interactive dashboard, PivotTables, Power Query & macro
+├── SQL/
+│   └── Pizza_Sales_KPI_Queries.sql    # T-SQL validation, KPI & trend queries
+├── VBA/
+│   └── ClearAllFilters.bas            # VBA script for one-click filter reset
+└── Image/
+    ├── dashboard.PNG                  # High-resolution dashboard screenshot
+    ├── clear-filter.png               # Custom reset filter icon
+    └── Pizza_Background.jpg           # Dashboard theme background
+```
+ 
+---
+ 
+## 8. How to Explore the Dashboard
+ 
+1. Download `Excel-Dashboard/pizza_sales.xlsm` and open it in **Microsoft Excel (Desktop, Windows)**.
+2. Click **Enable Content** when prompted so the *Reset All Filters* macro can run. This is the only macro in the file.
+3. Open the **Dashboard** sheet and filter dynamically with the **Pizza Category** slicer, the **Pizza Size** slicer and the **Order Date** timeline. Every KPI and chart updates together.
+4. Click the **Reset Filter** icon in the bottom-left control panel to clear all slicers and the timeline in one click.
+> **Note on refreshing data:** the Power Query connection points to a local SQL Server database (`Pizza_DB`). *Refresh All* therefore only works on a machine with that database. Slicers, timeline, PivotTables and the reset macro work without it, because the data is stored inside the workbook.
+ 
+---
+ 
+## 9. Limitations
+ 
+- **Single-year scope:** covers 2025 only, so year-over-year growth and multi-year seasonality cannot be evaluated.
+- **No cost or customer data:** profit margins, customer retention and order channels (dine-in vs. delivery) are outside the dataset.
+- **7 dates with no transactions:** 24–25 Sep, 5 / 12 / 19 / 26 Oct and 25 Dec.
+- **Bottom-5 query scope:** the bottom-5 query in the SQL file is filtered to December (`MONTH(order_date) = 12`), while the dashboard's bottom-5 chart covers the full year.
+---
+ 
+## 10. Tools & Technologies
+ 
+| Area | Tools |
+| :--- | :--- |
+| Database & Querying | Microsoft SQL Server (T-SQL) |
+| ETL & Data Preparation | Power Query |
+| Analysis & Modeling | PivotTables, PivotCharts |
+| Visualization & Automation | Excel dashboard, custom Slicers & Timeline, VBA macro |
+ 
+---
+ 
+**Author:** Abdulrhman Apodeep · [LinkedIn](https://www.linkedin.com/in/abdelrahman-abodeep) · [GitHub](https://github.com/abodeep)
